@@ -6,3 +6,4 @@ htmlcov/
 venv/
 data/result.json
 data/app.log
+result.json
