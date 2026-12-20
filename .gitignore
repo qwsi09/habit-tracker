@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.coverage
+htmlcov/
+.venv/
+venv/
+data/result.json
+data/app.log
