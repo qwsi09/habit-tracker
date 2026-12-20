@@ -3,6 +3,11 @@ import logging
 import sys
 from pathlib import Path
 
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent / "src"))
+
 from habit_tracker import HabitTracker, HabitPipeline
 from habit_tracker.factories import (
     create_streak_filter, create_frequency_filter,
